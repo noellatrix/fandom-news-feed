@@ -3,6 +3,11 @@
     "label": "The Daily Prophet",
     "items": [
       {
+        "title": "HBO Reveals a New Look at Hogwarts Castle as the Christmas Countdown Begins",
+        "link": "https://mugglenet.com/2026/11/hbo-harry-potter-new-hogwarts-castle-25-days-of-hogwarts/",
+        "date": "30 Nov"
+      },
+      {
         "title": "Funko Reveals Adorable New Harry Potter Collectibles for All Four Hogwarts Houses",
         "link": "https://mugglenet.com/2026/11/harry-potter-bitty-loungefly-funko-exclusive/",
         "date": "19 Nov"
@@ -21,11 +26,6 @@
         "title": "HBO Releases First Full \u201cHarry Potter\u201d Clip, Revealing a Scene That Wasn\u2019t in the Books",
         "link": "https://mugglenet.com/2026/11/hbo-harry-potter-first-full-clip-welcome-feast/",
         "date": "15 Nov"
-      },
-      {
-        "title": "Harry Potter Shop Reveals New HBO Wands, and They Look Very Different From the Movies",
-        "link": "https://mugglenet.com/2026/11/hbo-harry-potter-series-wands-now-available/",
-        "date": "9 Nov"
       }
     ]
   },
@@ -33,29 +33,29 @@
     "label": "Disney News",
     "items": [
       {
-        "title": "Disney HEYDUDE Shoes on Sale for Cyber Monday",
-        "link": "https://wdwnt.com/2026/11/disney-heydude-shoes-on-sale-for-cyber-monday/?adt_ei=*|EMAIL|*",
+        "title": "'Percy Jackson and the Olympians' Season 3 Already Streamed for 13 Million Hours",
+        "link": "https://wdwnt.com/2026/11/percy-jackson-and-the-olympians-season-3-already-streamed-for-13-million-hours/?adt_ei=*|EMAIL|*",
+        "date": "1 Dec"
+      },
+      {
+        "title": "Disneyland Collectible Medallions Featuring Donald, Daisy, Tinker Bell, and Sleeping Beauty Castle",
+        "link": "https://wdwnt.com/2026/11/disneyland-collectible-medallions-featuring-donald-daisy-tinker-bell-and-sleeping-beauty-castle/?adt_ei=*|EMAIL|*",
+        "date": "1 Dec"
+      },
+      {
+        "title": "Stage and Equipment Setup for Candlelight Processional at Disneyland",
+        "link": "https://wdwnt.com/2026/11/stage-and-equipment-setup-for-candlelight-processional-at-disneyland/?adt_ei=*|EMAIL|*",
+        "date": "1 Dec"
+      },
+      {
+        "title": "Tri-Circle-D Ranch and Disney's Fort Wilderness Resort Decorated for Holidays",
+        "link": "https://wdwnt.com/2026/11/tri-circle-d-ranch-and-disneys-fort-wilderness-resort-decorated-for-holidays/?adt_ei=*|EMAIL|*",
         "date": "30 Nov"
       },
       {
-        "title": "New Pins Featuring 'Meet the Robinsons,' Baymax, Lizzie McGuire, Mickey, and More Arrive at Disneyland",
-        "link": "https://wdwnt.com/2026/11/new-pins-featuring-meet-the-robinsons-baymax-lizzie-mcguire-mickey-and-more-arrive-at-disneyland/?adt_ei=*|EMAIL|*",
+        "title": "Gashapon Shop Opening at Tokyo DisneySea Next Year",
+        "link": "https://wdwnt.com/2026/11/gashapon-shop-opening-at-tokyo-disneysea-next-year/?adt_ei=*|EMAIL|*",
         "date": "30 Nov"
-      },
-      {
-        "title": "Star Wars, Spider-Man, and More Mug and Warmer Sets Arrive Online at Disney Store",
-        "link": "https://wdwnt.com/2026/11/star-wars-spider-man-and-more-mug-and-warmer-sets-arrive-online-at-disney-store/?adt_ei=*|EMAIL|*",
-        "date": "30 Nov"
-      },
-      {
-        "title": "Disneyland Resort T-Shirt Featuring Partners Statue, Park Icons, Rides, and More",
-        "link": "https://wdwnt.com/2026/11/disneyland-resort-t-shirt-featuring-partners-statue-park-icons-rides-and-more/?adt_ei=*|EMAIL|*",
-        "date": "30 Nov"
-      },
-      {
-        "title": "Menu Change Roundup! We\u2019ve Got a Word of WARNING About These Disney World Restaurants",
-        "link": "https://www.disneyfoodblog.com/2026/11/29/menu-change-roundup-weve-got-a-word-of-warning-about-these-disney-world-restaurants/",
-        "date": "29 Nov"
       }
     ]
   }
