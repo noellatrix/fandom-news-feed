@@ -3,6 +3,11 @@
     "label": "The Daily Prophet",
     "items": [
       {
+        "title": "Harry Potter Shop Reveals Its First Major Collection Inspired by the HBO Series",
+        "link": "https://mugglenet.com/2026/12/hbo-harry-potter-series-merchandise-collection/",
+        "date": "1 Dec"
+      },
+      {
         "title": "HBO Reveals a New Look at Hogwarts Castle as the Christmas Countdown Begins",
         "link": "https://mugglenet.com/2026/11/hbo-harry-potter-new-hogwarts-castle-25-days-of-hogwarts/",
         "date": "30 Nov"
@@ -21,11 +26,6 @@
         "title": "The New Harry Potter Cast Just Confirmed What Book Readers Have Been Hoping For",
         "link": "https://mugglenet.com/2026/11/hbo-harry-potter-trio-scholastic-interview/",
         "date": "15 Nov"
-      },
-      {
-        "title": "HBO Releases First Full \u201cHarry Potter\u201d Clip, Revealing a Scene That Wasn\u2019t in the Books",
-        "link": "https://mugglenet.com/2026/11/hbo-harry-potter-first-full-clip-welcome-feast/",
-        "date": "15 Nov"
       }
     ]
   },
@@ -33,29 +33,29 @@
     "label": "Disney News",
     "items": [
       {
-        "title": "'Percy Jackson and the Olympians' Season 3 Already Streamed for 13 Million Hours",
-        "link": "https://wdwnt.com/2026/11/percy-jackson-and-the-olympians-season-3-already-streamed-for-13-million-hours/?adt_ei=*|EMAIL|*",
+        "title": "Iger Was Seeking Father Figures & Obsessed With His Yacht, According to Unauthorized Biography",
+        "link": "https://wdwnt.com/2026/12/iger-was-seeking-father-figures-obsessed-with-his-yacht-according-to-unauthorized-biography/?adt_ei=*|EMAIL|*",
+        "date": "2 Dec"
+      },
+      {
+        "title": "Christmas Greenery and Golden Decor Grow Around Stage for Candlelight Processional at Disneyland",
+        "link": "https://wdwnt.com/2026/12/christmas-greenery-and-golden-decor-grow-around-stage-for-candlelight-processional-at-disneyland/?adt_ei=*|EMAIL|*",
+        "date": "2 Dec"
+      },
+      {
+        "title": "Holiday Movie Crests Added to The Crown & Crest Display in EPCOT\u2019s UK Pavilion",
+        "link": "https://wdwnt.com/2026/12/holiday-movie-crests-added-to-the-crown-crest-display-in-epcots-uk-pavilion/?adt_ei=*|EMAIL|*",
+        "date": "2 Dec"
+      },
+      {
+        "title": "Sienna Spiro to Cover Skeeter Davis\u2019 \u201cThe End of the World\u201d for \u2018Avengers: Doomsday\u2019",
+        "link": "https://wdwnt.com/2026/12/sienna-spiro-to-cover-skeeter-davis-the-end-of-the-world-for-avengers-doomsday/?adt_ei=*|EMAIL|*",
         "date": "1 Dec"
       },
       {
-        "title": "Disneyland Collectible Medallions Featuring Donald, Daisy, Tinker Bell, and Sleeping Beauty Castle",
-        "link": "https://wdwnt.com/2026/11/disneyland-collectible-medallions-featuring-donald-daisy-tinker-bell-and-sleeping-beauty-castle/?adt_ei=*|EMAIL|*",
+        "title": "Construction Walls Finally Removed From LEGO Store, Revealing Frozen, Avengers, Star Wars Windows at Downtown Disney",
+        "link": "https://wdwnt.com/2026/12/construction-walls-finally-removed-from-lego-store-revealing-frozen-avengers-star-wars-windows-at-downtown-disney/?adt_ei=*|EMAIL|*",
         "date": "1 Dec"
-      },
-      {
-        "title": "Stage and Equipment Setup for Candlelight Processional at Disneyland",
-        "link": "https://wdwnt.com/2026/11/stage-and-equipment-setup-for-candlelight-processional-at-disneyland/?adt_ei=*|EMAIL|*",
-        "date": "1 Dec"
-      },
-      {
-        "title": "Tri-Circle-D Ranch and Disney's Fort Wilderness Resort Decorated for Holidays",
-        "link": "https://wdwnt.com/2026/11/tri-circle-d-ranch-and-disneys-fort-wilderness-resort-decorated-for-holidays/?adt_ei=*|EMAIL|*",
-        "date": "30 Nov"
-      },
-      {
-        "title": "Gashapon Shop Opening at Tokyo DisneySea Next Year",
-        "link": "https://wdwnt.com/2026/11/gashapon-shop-opening-at-tokyo-disneysea-next-year/?adt_ei=*|EMAIL|*",
-        "date": "30 Nov"
       }
     ]
   }
